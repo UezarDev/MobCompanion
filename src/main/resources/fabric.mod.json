@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "mobcompanion",
+	"version": "0.1.0",
+	"name": "Mob Companion",
+	"description": "AI mob that assists players",
+	"authors": ["uezar"],
+	"contact": {},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["uezar.mobcompanion.MobCompanion"],
+		"client": ["uezar.mobcompanion.client.MobCompanionClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "1.21.x",
+		"java": ">=21"
+	}
+}

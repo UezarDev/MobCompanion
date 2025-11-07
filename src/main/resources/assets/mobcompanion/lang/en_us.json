@@ -1,0 +1,8 @@
+{
+  "key.mobcompanion.toggle_recording": "Toggle Recording",
+  "category.mobcompanion": "Mob Companion",
+  "message.mobcompanion.recording.enabled": "Mob Companion: Recording enabled",
+  "message.mobcompanion.recording.disabled": "Mob Companion: Recording disabled",
+  "message.mobcompanion.recording.waiting": "Mob Companion: Waiting for collector...",
+  "message.mobcompanion.recording.active": "Mob Companion: Recording in progress"
+}

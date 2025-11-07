@@ -1,0 +1,6 @@
+
+path: .
+train: yolo/images/train
+val: yolo/images/train
+nc: 1
+names: ['tree']
